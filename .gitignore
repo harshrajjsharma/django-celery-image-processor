@@ -1,0 +1,15 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Django specific
+*.sqlite3
+db.sqlite3
+
+# Uploaded Media Files (We don't want to upload test images to GitHub)
+media/
+
+# OS generated files
+.DS_Store
+Thumbs.db
